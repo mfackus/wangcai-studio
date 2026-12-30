@@ -4,6 +4,9 @@ Practical development for Telegram communities and TRON / USDT users.
 
 We take small, well-scoped development tasks and deliver test evidence with each change.
 
+## Case study
+
+- [Crystal-PDF mobile landing-page responsive fix](https://mfackus.github.io/wangcai-studio/case-studies/crystal-pdf.html) — one-file React/Tailwind fix, real Chrome checks across 27 viewport/font combinations, PR #169 submitted.
 ## @WCTRX 服务指南
 
 - [TRX 能量租赁：USDT 转账不想被烧 TRX](https://mfackus.github.io/wangcai-studio/energy/)
