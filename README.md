@@ -25,10 +25,13 @@ We take small, well-scoped development tasks and deliver test evidence with each
 
 ## How we work
 
-1. Confirm scope, bounty/fixed price and payment terms before starting
-2. Share progress tied to real commits, tests or screenshots
-3. Deliver a focused pull request or patch with verification notes
-4. Hand over clearly so the client can maintain the result
+AI can type code quickly. The harder part is deciding what the software should do, where it must stop, and proving it works. We focus on that part.
+
+1. Clarify the missing business rules and edge cases before coding
+2. Cut unnecessary scope and agree what is included, including revision rounds
+3. For payments, customer data or AI actions, add guardrails and human confirmation where needed
+4. Prove changes with tests, screenshots or measured checks
+5. Hand over clearly, with optional monthly maintenance after launch
 
 We use AI-assisted development with human review; we are happy to disclose this to clients or in pull requests.
 
